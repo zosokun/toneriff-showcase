@@ -17,8 +17,8 @@ and can talk to the pedal over WebUSB. My own programming background is C#.
 ## Screenshots
 
 ![Preset list from the pedal over Wi-Fi](img/presets.png)
+![Same preset, light theme](img/editor-light.png)
 ![Editor](img/editor.png)
-![Editor, light theme](img/editor-light.png)
 ![Cab mic placement](img/cab-mic.png)
 ![IR manager](img/irs.png)
 ![AirRiff box window](img/box.png)
