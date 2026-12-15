@@ -49,8 +49,9 @@ The box has two modes. At home it joins my Wi-Fi and only fully answers an app
 that has been paired with it. At a gig it makes its own network, so it
 works in venues with no Wi-Fi.
 
-ToneRiff never ships any of the pedal maker's data. It reads what it needs at
-runtime from the user's own install of the official editor.
+ToneRiff includes a model list from the open-source
+[helixgen-core](https://github.com/sheax0r/helixgen-core) project. It doesn't
+include any Line 6 software.
 
 ## What was hard
 
